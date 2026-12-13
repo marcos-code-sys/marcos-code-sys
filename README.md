@@ -6,7 +6,8 @@
 Construo e sustento software de **gestão hospitalar** onde erro de regra de negócio tem custo real, e levo essa disciplina para **APIs financeiras** e **agentes de IA**.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-marcos--code--sys-0d1117?style=for-the-badge&logo=netlify&logoColor=58a6ff)](https://marcos-code-sys.netlify.app)
-[![Sensorial](https://img.shields.io/badge/Site-Sensorial-6C47FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SEU-SITE-AQUI)
+[![Sensorial](https://img.shields.io/badge/Site-Sensorial-6C47FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marcos-code-sys.github.io/siteSensorial/)
+<!-- TROQUE "COLE-AQUI-SEU-USUARIO" pelo final da URL do seu LinkedIn (linkedin.com/in/ESTE-TRECHO) -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/COLE-AQUI-SEU-USUARIO)
 [![E-mail](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=marcosviniciussouzasilva07@gmail.com&su=Contato%20via%20GitHub)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5571987772415)
@@ -62,12 +63,16 @@ Manutenção e evolução de módulos clínicos e administrativos, com regras de
 ### 💳 Banking & Payment Gateway API
 Microsserviços financeiros assíncronos com foco em consistência das operações.
 **Stack:** Python · FastAPI · SQLAlchemy · Pydantic · PostgreSQL
-🔗 [Ver meus repositórios](https://github.com/marcos-code-sys?tab=repositories)
+🔗 [Ver repositórios](https://github.com/marcos-code-sys?tab=repositories)
+
+### 🌐 Sensorial
+Site institucional publicado via GitHub Pages.
+🔗 [Acessar o site](https://marcos-code-sys.github.io/siteSensorial/)
 
 ### 📱 GlassFlow Pro & SysNexus
 Soluções SaaS multi-tenant e CRM administrativo com geração automática de relatórios.
 **Stack:** Flutter · Electron · Supabase
-🔗 [Ver meus repositórios](https://github.com/marcos-code-sys?tab=repositories)
+🔗 [Ver repositórios](https://github.com/marcos-code-sys?tab=repositories)
 
 ---
 
