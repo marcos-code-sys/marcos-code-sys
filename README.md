@@ -6,7 +6,7 @@
 Construo e sustento software de **gestão hospitalar** onde erro de regra de negócio tem custo real, e levo essa disciplina para **APIs financeiras** e **agentes de IA**.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-marcos--code--sys-0d1117?style=for-the-badge&logo=netlify&logoColor=58a6ff)](https://marcos-code-sys.netlify.app)
-[![Sensorial](https://img.shields.io/badge/Site-Sensorial-6C47FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://COLE-AQUI-URL-DO-SITE-SENSORIAL)
+[![Sensorial](https://img.shields.io/badge/Site-Sensorial-6C47FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SEU-SITE-AQUI)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/COLE-AQUI-SEU-USUARIO)
 [![E-mail](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=marcosviniciussouzasilva07@gmail.com&su=Contato%20via%20GitHub)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5571987772415)
