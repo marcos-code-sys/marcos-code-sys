@@ -6,8 +6,12 @@
 Construo e sustento software de **gestão hospitalar** onde erro de regra de negócio tem custo real, e levo essa disciplina para **APIs financeiras** e **agentes de IA**.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-marcos--code--sys-0d1117?style=for-the-badge&logo=netlify&logoColor=58a6ff)](https://marcos-code-sys.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[SEU-USUARIO-REAL])
-[![E-mail](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[seu-email])
+[![Sensorial](https://img.shields.io/badge/Site-Sensorial-6C47FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://COLE-AQUI-URL-DO-SITE-SENSORIAL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/COLE-AQUI-SEU-USUARIO)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=marcosviniciussouzasilva07@gmail.com&su=Contato%20via%20GitHub)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5571987772415)
+
+📧 marcosviniciussouzasilva07@gmail.com
 
 </div>
 
@@ -19,21 +23,10 @@ Desenvolvedor na **WebMedical Software**, atuando em sistemas de gestão hospita
 
 - 🎓 Tecnólogo em ADS · Pós-graduado em Engenharia de Software
 - 🏥 **Domínio:** sistemas de saúde, legado crítico (Delphi, PHP, ASP) e modelagem/otimização SQL
-- 🤖 **Estudando e construindo agora:** agentes de IA com tool calling e MCP em Python → [link do repositório/projeto]
-- 💼 **Aberto a:** [vagas back-end / full-stack / IA aplicada · remoto/híbrido · CLT/PJ]
+- 🤖 **Estudando e construindo agora:** agentes de IA com tool calling e MCP em Python
+- 💼 **Aberto a oportunidades** em back-end, full-stack e IA aplicada
 
 > Meu princípio: transformar gargalo operacional em software simples, testável e que alguém consiga manter daqui a 2 anos.
-
----
-
-## 🎯 Impacto
-
-<!-- Preencha com resultados reais, mesmo aproximados. Este é o bloco que mais diferencia seu perfil. -->
-
-- Reduzi **[X%/Xh]** de [processo manual / tempo de consulta / tempo de relatório] em [sistema/módulo]
-- Otimizei consultas Firebird que levavam **[Xs → Ys]** em [módulo]
-- Entreguei **[N]** módulos/integrações em produção usados por **[N clínicas/usuários]**
-- Projetei API de pagamentos com **[recurso: idempotência, filas, webhooks, logs de auditoria]**
 
 ---
 
@@ -62,22 +55,19 @@ Desenvolvedor na **WebMedical Software**, atuando em sistemas de gestão hospita
 ## 📌 Projetos
 
 ### 🏥 Sistemas de Gestão Hospitalar · WebMedical Software
-**Problema:** manter e evoluir módulos clínicos/administrativos sem quebrar fluxos críticos.
-**O que fiz:** [funcionalidades, integrações, otimizações].
+Manutenção e evolução de módulos clínicos e administrativos, com regras de negócio críticas e consultas SQL avançadas.
 **Stack:** PHP · ASP · Delphi · Firebird
-*(código proprietário, posso detalhar a arquitetura em entrevista)*
+*(código proprietário; posso detalhar a arquitetura em entrevista)*
 
 ### 💳 Banking & Payment Gateway API
-**Problema:** processar operações financeiras de forma assíncrona e consistente.
-**O que fiz:** [ex.: filas, retentativas, idempotência, autenticação, testes].
+Microsserviços financeiros assíncronos com foco em consistência das operações.
 **Stack:** Python · FastAPI · SQLAlchemy · Pydantic · PostgreSQL
-🔗 [Repositório](link) · 📄 [Documentação/Swagger](link)
+🔗 [Ver meus repositórios](https://github.com/marcos-code-sys?tab=repositories)
 
 ### 📱 GlassFlow Pro & SysNexus
-**Problema:** [ex.: gestão de clientes e relatórios para negócios de vidraçaria].
-**O que fiz:** SaaS multi-tenant com CRM administrativo e geração automática de relatórios.
+Soluções SaaS multi-tenant e CRM administrativo com geração automática de relatórios.
 **Stack:** Flutter · Electron · Supabase
-🔗 [Demo](link) · [Repositório](link)
+🔗 [Ver meus repositórios](https://github.com/marcos-code-sys?tab=repositories)
 
 ---
 
@@ -93,6 +83,6 @@ Desenvolvedor na **WebMedical Software**, atuando em sistemas de gestão hospita
 
 <div align="center">
 
-**Quer conversar sobre sistemas de saúde, APIs ou IA aplicada?** [Me chame no LinkedIn](https://www.linkedin.com/in/[SEU-USUARIO-REAL]) 🤝
+**Quer conversar sobre sistemas de saúde, APIs ou IA aplicada?** Me chame por [e-mail](https://mail.google.com/mail/?view=cm&fs=1&to=marcosviniciussouzasilva07@gmail.com) ou [WhatsApp](https://wa.me/5571987772415) 🤝
 
 </div>
